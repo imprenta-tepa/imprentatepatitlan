@@ -1,5 +1,7 @@
 # Notas, decisiones y pendientes
 
+> **Nota 2026-11-27:** documento histórico. El sitio se publica desde `public/`; la fuente vigente de promociones es `public/promos.json` y la de confianza es `public/data/confianza.js`. Consulta `README.md` para el estado actual.
+
 **Última actualización:** 2026-11-20
 **Agente:** DeepSeek V4.1 Flash Free (OpenCode)
 **Fase actual:** Fase 4.0 publicada y verificada; Lotes 4A, 4B y 4C pendientes de datos y fotos reales.

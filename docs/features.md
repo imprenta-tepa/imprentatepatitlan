@@ -1,5 +1,7 @@
 # Qué hace cada bloque de la home
 
+> **Nota 2026-11-27:** este documento describe la versión anterior. El sitio ya construido vive en `public/`; la fuente de promociones es `public/promos.json`, las categorías están en `public/data/categorias.js` y los testimonios/trabajos en `public/data/confianza.js`. El funcionamiento nuevo está en `README.md` y `docs/promociones-format.md`.
+
 **Última actualización:** 2026-11-20
 **Agente:** DeepSeek V4.1 Flash Free (OpenCode)
 **Fase:** Fase 3 publicada en `main`; Fase 4.0 en `borrador`.

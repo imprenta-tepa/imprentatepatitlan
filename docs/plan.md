@@ -1,5 +1,7 @@
 # Plan de trabajo — Home Quad Print Tepatitlán
 
+> **Nota 2026-11-27:** documento histórico. El sitio se publica desde `public/`; las promociones están en `public/promos.json` y la confianza en `public/data/confianza.js`. Consulta `README.md`.
+
 **Última actualización:** 2026-11-20
 **Agente:** DeepSeek V4.1 Flash Free (OpenCode)
 **Rama de trabajo:** `borrador`

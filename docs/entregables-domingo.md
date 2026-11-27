@@ -1,10 +1,10 @@
 # Entregables de Domingo para Fase 4
 
-**Última actualización:** 2026-11-20
+**Última actualización:** 2026-11-27
 **Para:** Domingo (dueño de Quad Print)
 **Regla:** usar los nombres y rutas exactos de este documento. No cambiar mayúsculas, acentos ni guiones.
 
-Guardar cada archivo en la carpeta indicada, respetando la estructura del repositorio. Los archivos se aplican por lotes; no se publican solos.
+> **Nota 2026-11-27:** todas las rutas de imágenes y datos viven ahora dentro de `public/`. Por ejemplo, `promociones/foto.webp` significa `public/promociones/foto.webp`, y `data/confianza.js` significa `public/data/confianza.js`. El sitio ya no usa build: se publica directamente `public/`.
 
 ---
 
@@ -26,10 +26,10 @@ Nota: estos nombres sustituyen a los archivos actuales de `promociones/`. En el 
 
 ## 2. Fotos de servicios
 
-Formato de entrega: JPG o WebP de alta calidad. El build recorta a 16:10 y publica 800 y 1200 px en WebP y JPG.
+Formato de entrega: JPG o WebP de alta calidad. Se publican versiones 800 y 1200 px en WebP y JPG dentro de `public/derivados/servicios/`.
 Peso máximo publicado: 200 KB por archivo.
 
-**Estado:** las 6 fotos se recibieron el 2026-11-19. Son mockups/ilustraciones de 1376 x 768 px (no fotos reales de trabajos). Se recortaron a 16:10 y están integradas con la etiqueta “Imagen ilustrativa”. El origen y la licencia están registrados en `docs/notas.md`. Al recibir una foto real, cambiar `ilustrativa: false` en `data/servicios.js`; la etiqueta y el prefijo del alt desaparecen sin editar HTML.
+**Estado:** las 6 fotos se recibieron el 2026-11-19. Son mockups/ilustraciones de 1376 x 768 px (no fotos reales de trabajos). Se recortaron a 16:10 y están integradas con la etiqueta “Imagen ilustrativa”. El origen y la licencia están registrados en `docs/notas.md`. Al recibir una foto real, cambiar `ilustrativa: false` en `public/data/servicios.js`; la etiqueta y el prefijo del alt desaparecen sin editar HTML.
 
 | # | Archivo exacto | Servicio | Alt sugerido |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Peso máximo: 200 KB por archivo. Mínimo 4 fotos; se pueden entregar hasta 8.
 | `galeria/trabajo-07.webp` | Opcional. Describir la pieza real. |
 | `galeria/trabajo-08.webp` | Opcional. Describir la pieza real. |
 
-El `alt` definitivo se escribe en `data/testimonios.js` al recibir cada foto. No se inventa la descripción.
+El `alt` definitivo se escribe en `public/data/confianza.js` al recibir cada foto. No se inventa la descripción.
 
 ### Retratos opcionales de testimonios
 
