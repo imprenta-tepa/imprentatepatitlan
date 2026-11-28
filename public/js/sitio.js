@@ -672,6 +672,10 @@ if (formulario) {
       servicio?.focus();
       return;
     }
+    if (!detalles || !detalles.value.trim()) {
+      detalles?.focus();
+      return;
+    }
 
     const lineas = [
       'Hola, quiero cotizar un proyecto con Quad Print · Imprenta Tepa.',
@@ -785,7 +789,11 @@ prepararConfianza();
 /* ---------- El botón flotante no tapa el formulario ni el pie ---------- */
 const flotante = document.querySelector('.wa-float');
 if (flotante && 'IntersectionObserver' in window) {
-  const zonas = [document.getElementById('quoteForm'), document.querySelector('.footer')].filter(Boolean);
+  const zonas = [
+    document.getElementById('quoteForm'),
+    document.querySelector('.trust-strip'),
+    document.querySelector('.footer')
+  ].filter(Boolean);
   const visibles = new Set();
   const observador = new IntersectionObserver(entradas => {
     entradas.forEach(entrada => {
@@ -805,11 +813,19 @@ function revisarCtaFlotante() {
   cuadroCta = requestAnimationFrame(() => {
     cuadroCta = 0;
     const cajaBoton = flotante.getBoundingClientRect();
-    const tapado = $$('.promo-cta').some(enlace => {
-      const cajaCta = enlace.getBoundingClientRect();
-      return cajaCta.width > 0 && cajaCta.height > 0
-        && !(cajaBoton.right < cajaCta.left || cajaBoton.left > cajaCta.right
-          || cajaBoton.bottom < cajaCta.top || cajaBoton.top > cajaCta.bottom);
+    const objetivos = $$([
+      '.promo-title', '.promo-price', '.promo-kicker', '.promo-desc',
+      '.promo-validity', '.promo-cta', '.service-card__kicker',
+      '.service-card h3', '.service-card__examples', '.service-card__link',
+      '.contact__label', '.contact__item a', '.contact__item p',
+      '.contact__status', '.hours', '.trust-strip__item',
+      '.footer__col a', '.footer__brand p'
+    ].join(','));
+    const tapado = objetivos.some(elemento => {
+      const caja = elemento.getBoundingClientRect();
+      return caja.width > 0 && caja.height > 0
+        && !(cajaBoton.right < caja.left || cajaBoton.left > caja.right
+          || cajaBoton.bottom < caja.top || cajaBoton.top > caja.bottom);
     });
     flotante.classList.toggle('is-oculto-cta', tapado);
   });

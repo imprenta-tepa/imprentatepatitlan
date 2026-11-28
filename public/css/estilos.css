@@ -436,7 +436,7 @@ p { margin: 0; }
 .hero__lead {
   max-width: 620px;
   margin-top: 26px;
-  color: var(--gray);
+  color: var(--gray-2);
   font-size: clamp(15px, 1.4vw, 17px);
   line-height: 1.65;
 }
@@ -1358,11 +1358,31 @@ p { margin: 0; }
 }
 
 .field > span {
-  color: #6a6e70;
-  font-size: 9px;
+  color: var(--gray-2);
+  font-size: 12px;
   font-weight: 800;
-  letter-spacing: 1.3px;
+  letter-spacing: .8px;
   text-transform: uppercase;
+}
+
+.field__mark {
+  color: var(--magenta-text);
+  font-weight: 900;
+}
+
+.field__optional {
+  color: var(--gray-2);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.quote__legend {
+  color: var(--gray-2);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .field input,
@@ -1393,10 +1413,14 @@ p { margin: 0; }
 }
 
 .quote__note {
-  color: #6a6e70;
-  font-size: 10px;
-  line-height: 1.5;
+  color: var(--gray-2);
+  font-size: 12px;
+  line-height: 1.55;
   text-align: center;
+}
+
+.quote__note span {
+  display: block;
 }
 
 /* ---------- Cierre ---------- */
@@ -1867,8 +1891,15 @@ dialog::backdrop { background: rgba(0, 0, 0, .82); }
   .footer__brand { grid-column: auto; }
   .footer__bottom { flex-direction: column; gap: 8px; }
 
-  .wa-float { padding: 10px; }
+  .wa-float {
+    width: 44px;
+    height: 44px;
+    justify-content: center;
+    gap: 0;
+    padding: 8px;
+  }
   .wa-float span { display: none; }
+  .wa-float img { width: 18px; height: 18px; }
 
   .viewer__bar { padding: 10px 12px; }
   .viewer__actions { padding: 10px 12px; }
@@ -2131,4 +2162,155 @@ dialog::backdrop { background: rgba(0, 0, 0, .82); }
 @media (max-width: 540px) {
   .promo-price--text { font-size: 19px; }
   .promo-badge { font-size: 9px; }
+}
+
+/* =========================================================
+   Ajustes visuales móviles: catálogo compacto y carrusel
+   ========================================================= */
+
+@media (max-width: 760px) {
+  .section {
+    padding-bottom: calc(clamp(64px, 9vw, 112px) + 28px);
+  }
+
+  /* La tarjeta no lleva marco: la imagen llega de borde a borde. */
+  .promo-card {
+    height: auto;
+    background: transparent;
+    border: 0;
+  }
+
+  .promo-media,
+  .promo-open {
+    background: transparent;
+  }
+
+  .promo-open img {
+    object-fit: cover;
+    padding: 0;
+  }
+
+  /* Las imágenes actuales son cuadradas: se ven completas, sin recortar
+     el precio que traen dentro, pero el marco sigue siendo 4:5. */
+  .promo-open.is-square img {
+    object-fit: contain;
+    padding: 0;
+  }
+
+  .promo-card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .promo-card:hover .promo-open img {
+    transform: none;
+  }
+
+  .promo-body {
+    gap: 5px;
+    padding: 10px 0 0;
+  }
+
+  /* Catálogo en dos columnas, solo imagen, título, precio y botón. */
+  .catalog__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 12px;
+  }
+
+  .catalog__grid .promo-kicker,
+  .catalog__grid .promo-desc,
+  .catalog__grid .promo-validity,
+  .catalog__grid .promo-zoom {
+    display: none;
+  }
+
+  .catalog__grid .promo-title {
+    min-height: 34px;
+    font-size: 14px;
+    line-height: 1.2;
+    letter-spacing: -.02em;
+  }
+
+  .catalog__grid .promo-price {
+    margin-top: 0;
+    font-size: 18px;
+  }
+
+  .catalog__grid .promo-price--text {
+    font-size: 16px;
+  }
+
+  .catalog__grid .promo-price--pending {
+    font-size: 11px;
+  }
+
+  .catalog__grid .promo-actions {
+    margin-top: 2px;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .catalog__grid .promo-cta {
+    min-height: 44px;
+    padding: 8px 6px;
+    font-size: 10px;
+    line-height: 1.15;
+  }
+
+  .catalog__grid .promo-cta span {
+    display: none;
+  }
+
+  /* Destacadas: carrusel horizontal con scroll-snap. */
+  .featured {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 12px;
+    overflow-x: auto;
+    padding-right: var(--pad);
+    padding-bottom: 10px;
+    margin-right: calc(-1 * var(--pad));
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .featured::-webkit-scrollbar {
+    display: none;
+  }
+
+  .featured .promo-card {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
+  }
+
+  .featured .promo-body {
+    padding: 10px 0 0;
+  }
+
+  .featured .promo-zoom {
+    display: none;
+  }
+
+  .featured .promo-cta {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .catalog__grid {
+    gap: 16px 10px;
+  }
+
+  .catalog__grid .promo-title {
+    font-size: 13px;
+  }
+
+  .catalog__grid .promo-price--text {
+    font-size: 15px;
+  }
+
+  .featured .promo-card {
+    flex-basis: 88%;
+  }
 }

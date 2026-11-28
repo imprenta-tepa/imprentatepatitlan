@@ -407,9 +407,10 @@
 
           <form class="quote" id="quoteForm">
             <span class="quote__label">QUIERO COTIZAR</span>
+            <p class="quote__legend"><span class="field__mark" aria-hidden="true">*</span> Campos obligatorios</p>
             <label class="field">
-              <span>Servicio</span>
-              <select id="quoteService" required>
+              <span>Servicio <span class="field__mark" aria-hidden="true">*</span></span>
+              <select id="quoteService" required aria-required="true">
                 <option value="">Elige una opción</option>
                 <option>Papelería comercial y empresarial</option>
                 <option>Gran formato</option>
@@ -422,24 +423,24 @@
             </label>
             <div class="field-row">
               <label class="field">
-                <span>Cantidad</span>
+                <span>Cantidad <span class="field__optional">(opcional)</span></span>
                 <input id="quoteQty" type="text" inputmode="numeric" placeholder="Ej. 100">
               </label>
               <label class="field">
-                <span>Fecha aproximada</span>
+                <span>Fecha aproximada <span class="field__optional">(opcional)</span></span>
                 <input id="quoteDate" type="text" placeholder="Ej. esta semana">
               </label>
             </div>
             <label class="field">
-              <span>Medidas (opcional)</span>
+              <span>Medidas <span class="field__optional">(opcional)</span></span>
               <input id="quoteSize" type="text" placeholder="Ej. 2x1 m">
             </label>
             <label class="field">
-              <span>Detalles</span>
-              <textarea id="quoteDetails" rows="4" placeholder="Material, colores, idea o archivo que ya tienes…"></textarea>
+              <span>Detalles <span class="field__mark" aria-hidden="true">*</span></span>
+              <textarea id="quoteDetails" rows="4" required aria-required="true" placeholder="Material, colores, idea o archivo que ya tienes…"></textarea>
             </label>
             <button class="btn btn--green" type="submit">Preparar cotización <span aria-hidden="true">↗</span></button>
-            <p class="quote__note">Después de enviar, mándanos tu archivo o diseño por WhatsApp.<br> No se envía nada automáticamente.</p>
+            <p class="quote__note"><span>Después de enviar, mándanos tu archivo o diseño por WhatsApp.</span><span>No se envía nada automáticamente.</span></p>
           </form>
         </div>
 
