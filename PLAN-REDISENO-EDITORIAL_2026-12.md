@@ -12,8 +12,8 @@
 - **Marca principal:** Quad Print · Imprenta Tepa (local físico)
 - **Empresa hermana:** IT Imprenta (`public/LOGOS/it-imprenta.svg`, canal de ventas web del mismo taller)
 - **Domicilio:** `21 de Marzo 603-B, Col. Del Carmen, C.P. 47690, Tepatitlán de Morelos, Jalisco`
-- **WhatsApp (cotizaciones y archivos):** `378 101 1768` (`https://wa.me/5213781011768`)
-- **Teléfono (llamadas):** `378 109 7423` (`tel:+523781097423`)
+- **WhatsApp (cotizaciones y archivos):** `378 109 7423` (`https://wa.me/5213781097423`)
+- **Teléfono (llamadas):** `378 101 1768` (`tel:+523781011768`)
 - **Correo:** `imprentatepa@gmail.com`
 - **Horario:** Lunes a viernes 10:00–14:00 y 16:00–20:00 · Sábado 10:00–14:00 · Domingo solo con cita previa
 

@@ -1,4 +1,4 @@
-const WA_NUM = '5213781011768';
+const WA_NUM = '5213781097423';
 const PROMOS_INICIALES = 6;
 
 function buildWaUrl(msg) {

@@ -32,7 +32,7 @@
 
 * **Google Maps (Perfil de Negocio):** Mantén **una sola ficha física** a nombre de **Quad Print · Imprenta Tepa** en `21 de Marzo 603-B`. No crees una segunda ficha para *IT Imprenta* en el mismo domicilio, porque Google las marca como duplicadas.
 * **Google Search Console:** Cada dominio/sitio web (`imprentatepa.com` y, en su momento, el de *IT Imprenta*) sí puede indexarse por separado sin ningún problema.
-* **Atención por WhatsApp:** Puedes atender ambos canales en el mismo número (`378 101 1768`) diferenciando el origen con el mensaje prellenado (*"Hola, cotizo desde Quad Print"* vs *"Hola, pedido web desde IT Imprenta"*).
+* **Atención por WhatsApp:** Puedes atender ambos canales en el mismo número (`378 109 7423`) diferenciando el origen con el mensaje prellenado (*"Hola, cotizo desde Quad Print"* vs *"Hola, pedido web desde IT Imprenta"*).
 
 ---
 
